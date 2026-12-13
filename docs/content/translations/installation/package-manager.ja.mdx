@@ -81,11 +81,11 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 
 | 種類     | プラットフォーム      | コマンド                      | リンク                                                                                                          |
 |----------|---------------|------------------------------|---------------------------------------------------------------------------------------------------------------|
-| AUR      | Arch Linux    | `? -S sing-box`              | [![AUR package](https://repology.org/badge/version-for-repo/aur/sing-box.svg)][aur]                           |
+| pacman | Arch Linux    | `pacman -S sing-box` | [![Arch Linux package](https://repology.org/badge/version-for-repo/arch/sing-box.svg)][arch] |
 | nixpkgs  | NixOS         | `nix-env -iA nixos.sing-box` | [![nixpkgs unstable package](https://repology.org/badge/version-for-repo/nix_unstable/sing-box.svg)][nixpkgs] |
 | Homebrew | macOS / Linux | `brew install sing-box`      | [![Homebrew package](https://repology.org/badge/version-for-repo/homebrew/sing-box.svg)][brew]                |
 | APK      | Alpine        | `apk add sing-box`           | [![Alpine Linux Edge package](https://repology.org/badge/version-for-repo/alpine_edge/sing-box.svg)][alpine]  |
-| DEB      | AOSC          | `apt install sing-box`       | [![AOSC package](https://repology.org/badge/version-for-repo/aosc/sing-box.svg)][aosc]                        |
+| DEB      | AOSC          | `oma install sing-box`       | [![AOSC package](https://repology.org/badge/version-for-repo/aosc/sing-box.svg)][aosc]                        |
 
 </Tab>
 <Tab value="macOS">
@@ -101,14 +101,14 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 |------------|----------|---------------------------|-----------------------------------------------------------------------------------------------------|
 | Scoop      | Windows  | `scoop install sing-box`  | [![Scoop package](https://repology.org/badge/version-for-repo/scoop/sing-box.svg)][scoop]           |
 | Chocolatey | Windows  | `choco install sing-box`  | [![Chocolatey package](https://repology.org/badge/version-for-repo/chocolatey/sing-box.svg)][choco] |
-| winget     | Windows  | `winget install sing-box` | [![winget package](https://repology.org/badge/version-for-repo/winget/sing-box.svg)][winget]        |
+| winget     | Windows  | `winget install --id SagerNet.sing-box --exact` | [![winget package](https://img.shields.io/winget/v/SagerNet.sing-box.svg)][winget] |
 
 </Tab>
 <Tab value="Android">
 
 | 種類   | プラットフォーム | コマンド            | リンク                                                                                         |
 |--------|----------|--------------------|----------------------------------------------------------------------------------------------|
-| Termux | Android  | `pkg add sing-box` | [![Termux package](https://repology.org/badge/version-for-repo/termux/sing-box.svg)][termux] |
+| Termux | Android  | `pkg install sing-box` | [![Termux package](https://repology.org/badge/version-for-repo/termux/sing-box.svg)][termux] |
 
 </Tab>
 <Tab value="FreeBSD">
@@ -124,10 +124,9 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 
 | 種類       | プラットフォーム | リンク                                                                                      | 問題                             |
 |------------|----------|-------------------------------------------------------------------------------------------|-----------------------------------------|
-| DEB        | AOSC     | [aosc-os-abbs](https://github.com/AOSC-Dev/aosc-os-abbs/tree/stable/app-network/sing-box) | ビルドタグリストの不適切な変更 |
-| Homebrew   | /        | [homebrew-core][brew]                                                                     | ビルドタグリストの不適切な変更 |
+| APK | Alpine | [aports](https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/community/sing-box) | ビルドタグリストの不適切な変更 |
 | Termux     | Android  | [termux-packages][termux]                                                                 | ビルドタグリストの不適切な変更 |
-| FreshPorts | FreeBSD  | [FreeBSD ports][ports]                                                                    | 古いGo（go1.20）                        |
+| FreshPorts | FreeBSD  | [FreeBSD ports][ports]                                                                    | ビルドタグリストの不適切な変更 |
 
 これらを利用している場合は、各提供元に問題を報告してください。
 
@@ -151,9 +150,9 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 
 [alpine]: https://pkgs.alpinelinux.org/packages?name=sing-box
 
-[aur]: https://aur.archlinux.org/packages/sing-box
+[arch]: https://archlinux.org/packages/extra/x86_64/sing-box/
 
-[nixpkgs]: https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/tools/networking/sing-box/default.nix
+[nixpkgs]: https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/si/sing-box/package.nix
 
 [brew]: https://formulae.brew.sh/formula/sing-box
 

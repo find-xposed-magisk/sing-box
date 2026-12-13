@@ -81,11 +81,11 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 
 | Түрі     | Платформа     | Команда                      | Сілтеме                                                                                                         |
 |----------|---------------|------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| AUR      | Arch Linux    | `? -S sing-box`              | [![AUR пакеті](https://repology.org/badge/version-for-repo/aur/sing-box.svg)][aur]                              |
+| pacman   | Arch Linux    | `pacman -S sing-box`         | [![Arch Linux пакеті](https://repology.org/badge/version-for-repo/arch/sing-box.svg)][arch]                     |
 | nixpkgs  | NixOS         | `nix-env -iA nixos.sing-box` | [![nixpkgs тұрақсыз пакеті](https://repology.org/badge/version-for-repo/nix_unstable/sing-box.svg)][nixpkgs]    |
 | Homebrew | macOS / Linux | `brew install sing-box`      | [![Homebrew пакеті](https://repology.org/badge/version-for-repo/homebrew/sing-box.svg)][brew]                   |
 | APK      | Alpine        | `apk add sing-box`           | [![Alpine Linux Edge пакеті](https://repology.org/badge/version-for-repo/alpine_edge/sing-box.svg)][alpine]     |
-| DEB      | AOSC          | `apt install sing-box`       | [![AOSC пакеті](https://repology.org/badge/version-for-repo/aosc/sing-box.svg)][aosc]                           |
+| DEB      | AOSC          | `oma install sing-box`       | [![AOSC пакеті](https://repology.org/badge/version-for-repo/aosc/sing-box.svg)][aosc]                           |
 
 </Tab>
 <Tab value="macOS">
@@ -97,18 +97,18 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 </Tab>
 <Tab value="Windows">
 
-| Түрі       | Платформа | Команда                   | Сілтеме                                                                                              |
-|------------|-----------|---------------------------|------------------------------------------------------------------------------------------------------|
-| Scoop      | Windows   | `scoop install sing-box`  | [![Scoop пакеті](https://repology.org/badge/version-for-repo/scoop/sing-box.svg)][scoop]             |
-| Chocolatey | Windows   | `choco install sing-box`  | [![Chocolatey пакеті](https://repology.org/badge/version-for-repo/chocolatey/sing-box.svg)][choco]   |
-| winget     | Windows   | `winget install sing-box` | [![winget пакеті](https://repology.org/badge/version-for-repo/winget/sing-box.svg)][winget]          |
+| Түрі       | Платформа | Команда                                         | Сілтеме                                                                                              |
+|------------|-----------|-------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| Scoop      | Windows   | `scoop install sing-box`                        | [![Scoop пакеті](https://repology.org/badge/version-for-repo/scoop/sing-box.svg)][scoop]             |
+| Chocolatey | Windows   | `choco install sing-box`                        | [![Chocolatey пакеті](https://repology.org/badge/version-for-repo/chocolatey/sing-box.svg)][choco]   |
+| winget     | Windows   | `winget install --id SagerNet.sing-box --exact` | [![winget пакеті](https://img.shields.io/winget/v/SagerNet.sing-box.svg)][winget]                    |
 
 </Tab>
 <Tab value="Android">
 
-| Түрі   | Платформа | Команда            | Сілтеме                                                                                      |
-|--------|-----------|--------------------|----------------------------------------------------------------------------------------------|
-| Termux | Android   | `pkg add sing-box` | [![Termux пакеті](https://repology.org/badge/version-for-repo/termux/sing-box.svg)][termux]  |
+| Түрі   | Платформа | Команда                | Сілтеме                                                                                      |
+|--------|-----------|------------------------|----------------------------------------------------------------------------------------------|
+| Termux | Android   | `pkg install sing-box` | [![Termux пакеті](https://repology.org/badge/version-for-repo/termux/sing-box.svg)][termux]  |
 
 </Tab>
 <Tab value="FreeBSD">
@@ -124,10 +124,9 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 
 | Түрі       | Платформа | Сілтеме                                                                                   | Мәселелер                                      |
 |------------|-----------|-------------------------------------------------------------------------------------------|------------------------------------------------|
-| DEB        | AOSC      | [aosc-os-abbs](https://github.com/AOSC-Dev/aosc-os-abbs/tree/stable/app-network/sing-box) | Құрастыру тегтері тізімінің мәселелі өзгерісі  |
-| Homebrew   | /         | [homebrew-core][brew]                                                                     | Құрастыру тегтері тізімінің мәселелі өзгерісі  |
+| APK        | Alpine    | [aports](https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/community/sing-box)   | Құрастыру тегтері тізімінің мәселелі өзгерісі  |
 | Termux     | Android   | [termux-packages][termux]                                                                 | Құрастыру тегтері тізімінің мәселелі өзгерісі  |
-| FreshPorts | FreeBSD   | [FreeBSD ports][ports]                                                                    | Ескі Go (go1.20)                               |
+| FreshPorts | FreeBSD   | [FreeBSD ports][ports]                                                                    | Құрастыру тегтері тізімінің мәселелі өзгерісі  |
 
 Егер олардың пайдаланушысы болсаңыз, оларға мәселе туралы хабарлаңыз:
 
@@ -151,9 +150,9 @@ curl -fsSL https://sing-box.app/install.sh | sh -s -- --version <version>
 
 [alpine]: https://pkgs.alpinelinux.org/packages?name=sing-box
 
-[aur]: https://aur.archlinux.org/packages/sing-box
+[arch]: https://archlinux.org/packages/extra/x86_64/sing-box/
 
-[nixpkgs]: https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/tools/networking/sing-box/default.nix
+[nixpkgs]: https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/si/sing-box/package.nix
 
 [brew]: https://formulae.brew.sh/formula/sing-box
 
